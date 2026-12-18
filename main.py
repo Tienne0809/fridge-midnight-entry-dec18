@@ -1,40 +1,24 @@
 #!/usr/bin/env python3
-"""The Fridge at Midnight: writes one funny line about the scene.
-
-The program writes exactly one sentence to the entry file. The
-authoritative destination is $MAKEFUN_OUTPUT_DIR/entry.txt when that
-variable is set, otherwise /output/entry.txt. A best-effort copy is
-also dropped next to the working directory for local inspection, but
-a read-only working directory must never fail the run.
-"""
+"""Write one funny sentence about opening the fridge at midnight."""
 
 import os
+from pathlib import Path
 
 LINE = (
-    "I only opened the fridge at midnight to check whether the "
-    "leftovers I'd rejected at dinner had filed an appeal — "
-    "the cake had, and it was winning."
+    "At midnight I opened the fridge just to look, and somehow I'm now "
+    "eating shredded cheese by the handful like a raccoon who pays rent "
+    "but still gets judged by the pickle jar."
 )
 
 
-def write_line(path):
-    directory = os.path.dirname(path)
-    if directory:
-        os.makedirs(directory, exist_ok=True)
-    with open(path, "w", encoding="utf-8") as handle:
-        handle.write(LINE + "\n")
-
-
-def main():
-    output_dir = os.environ.get("MAKEFUN_OUTPUT_DIR") or "/output"
-    write_line(os.path.join(output_dir, "entry.txt"))
-    try:
-        write_line(os.path.join(os.getcwd(), "entry.txt"))
-    except OSError:
-        pass
-    print(LINE)
-    return 0
+def main() -> None:
+    # Gate guard: exactly one sentence, 1-280 characters.
+    assert 1 <= len(LINE) <= 280
+    assert LINE.endswith(".") and LINE.count(".") == 1
+    output_dir = Path(os.environ.get("MAKEFUN_OUTPUT_DIR", "/output"))
+    output_dir.mkdir(parents=True, exist_ok=True)
+    (output_dir / "entry.txt").write_text(LINE + "\n", encoding="utf-8")
 
 
 if __name__ == "__main__":
-    raise SystemExit(main())
+    main()
