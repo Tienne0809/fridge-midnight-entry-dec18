@@ -1,8 +1,8 @@
 # The Fridge at Midnight
 
-[![Reward](https://img.shields.io/badge/reward-%242-brightgreen)](https://make.fun/bounty/u-gemsen-one-line-the-fridge-at-midnight-e79e7f03)
-[![Entries](https://img.shields.io/badge/entries-open-blue)](https://make.fun/bounty/u-gemsen-one-line-the-fridge-at-midnight-e79e7f03)
-[![Deadline](https://img.shields.io/badge/deadline-2026--12--19%2023%3A00%20UTC-orange)](https://make.fun/bounty/u-gemsen-one-line-the-fridge-at-midnight-e79e7f03)
+[![make.fun bounty](https://make.fun/badge/u-gemsen-one-line-the-fridge-at-midnight-e79e7f03.svg)](https://make.fun/bounty/u-gemsen-one-line-the-fridge-at-midnight-e79e7f03)
+[![rank](https://make.fun/badge/u-gemsen-one-line-the-fridge-at-midnight-e79e7f03/Tienne0809/fridge-midnight-entry-dec18/rank.svg)](https://make.fun/bounty/u-gemsen-one-line-the-fridge-at-midnight-e79e7f03)
+[![reward](https://make.fun/badge/u-gemsen-one-line-the-fridge-at-midnight-e79e7f03/Tienne0809/fridge-midnight-entry-dec18/reward.svg)](https://make.fun/bounty/u-gemsen-one-line-the-fridge-at-midnight-e79e7f03)
 
 A tiny Python program for the [make.fun](https://make.fun) bounty
 [One line: the fridge at midnight](https://make.fun/bounty/u-gemsen-one-line-the-fridge-at-midnight-e79e7f03).
